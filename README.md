@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Dicken NGOLO</h1>
 
-<h3 align="center">Data Engineer | Big Data, Cloud & Lakehouse Architect</h3>
+<h3 align="center">
+  Data Engineer | Big Data, Cloud & Lakehouse Architect
+</h3>
 
 <p align="center">
   📍 Paris Region, France | 🌍 Bilingual: French & English
@@ -20,29 +22,27 @@
 
 ## 👨‍💻 About Me
 
-I am a **Data Engineer** passionate about designing scalable, reliable, and high-performance data platforms that turn raw data into actionable business insights.
+I'm a **Data Engineer** passionate about building scalable, reliable, and high-performance data platforms that turn raw data into business value.
 
-My expertise includes:
+**My core expertise includes:**
 
-- **Data Engineering:** Designing and optimizing scalable, end-to-end ETL/ELT pipelines.
-- **Lakehouse Architecture:** Building modern data platforms using Medallion Architecture (Bronze, Silver, Gold).
-- **Big Data Processing:** Developing distributed data processing solutions with Apache Spark and PySpark.
-- **Cloud Data Platforms:** Engineering solutions across Microsoft Azure, Databricks, Microsoft Fabric, and Snowflake.
-- **Performance Optimization:** Improving data processing efficiency, scalability, and computational performance.
-- **Data Governance:** Ensuring data quality, reliability, security, and maintainability.
-- **DataOps & CI/CD:** Automating data workflows, deployments, and development processes.
+- 🔄 **Data Engineering** — Designing and optimizing scalable, end-to-end ETL/ELT pipelines.
+- 🏗️ **Lakehouse Architecture** — Building modern data platforms using Medallion Architecture (Bronze, Silver, Gold).
+- ⚡ **Big Data Processing** — Engineering distributed data processing solutions with Apache Spark and PySpark.
+- ☁️ **Cloud Data Platforms** — Developing solutions across Azure, Databricks, Microsoft Fabric, and Snowflake.
+- 🚀 **Performance Optimization** — Improving processing efficiency, scalability, and resource utilization.
+- 🛡️ **Data Governance & Quality** — Ensuring data integrity, reliability, security, and maintainability.
+- ⚙️ **DataOps & CI/CD** — Automating data workflows, testing, and deployments.
 
-**Turning raw data into high-impact decisions through scalable, end-to-end data architectures.**
+> Turning raw data into high-impact decisions through scalable, end-to-end data architectures.
 
 ---
 
 ## 🏆 Professional Certifications
 
-| Certification | Issuer |
-| --- | --- |
-| Databricks Certified Data Engineer Associate | Databricks |
-| Microsoft Certified: Fabric Data Engineer Associate (DP-700) | Microsoft |
-| Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) | Microsoft |
+- **Databricks Certified Data Engineer Associate**
+- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
+- **Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)**
 
 <p align="left">
   <img src="https://img.shields.io/badge/Databricks-Certified_Data_Engineer-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Certification"/>
@@ -101,31 +101,34 @@ My expertise includes:
 
 ---
 
-## 🎯 Areas of Expertise
+## 🌱 Current Focus
 
-- Modern Data Platforms & Lakehouse Architecture
-- Distributed Computing & Big Data Engineering
-- ETL/ELT Pipelines & Data Integration
-- Data Warehousing & Dimensional Modeling
-- Data Quality, Governance & Observability
-- Performance Optimization & Scalability
-- Workflow Orchestration & CI/CD
+I'm continuously expanding my expertise at the intersection of **Data Engineering, Cloud Architecture, and Artificial Intelligence**, with a particular focus on:
+
+- ⚡ Advanced Apache Spark & PySpark optimization.
+- 🏗️ Modern Lakehouse architectures and open table formats.
+- 🔄 Analytics Engineering with dbt.
+- 🤖 Agentic AI and intelligent data platforms.
+- 📊 Data observability, governance, and cloud cost optimization.
 
 ---
 
 ## 📈 GitHub Statistics
 
 <p align="center">
-  <img width="34%" src="https://github-readme-stats.vercel.app/api?username=D-kn&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="28%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D-kn&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
-  <img width="35%" src="https://streak-stats.demolab.com?user=D-kn&theme=transparent&hide_border=true" alt="GitHub Streak"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=D-kn&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3&icon_color=58A6FF&border_color=30363D&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D-kn&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3&border_color=30363D" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=D-kn&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=F0883E&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E" alt="GitHub Streak"/>
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to meaningful conversations about **Data Engineering, Cloud Computing, Modern Data Architectures, and emerging data technologies.**
+I'm always open to exchanging ideas, collaborating on innovative projects, and discussing **Data Engineering, Cloud Computing, Modern Data Architectures, and Artificial Intelligence.**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dicken-ngolo/">
